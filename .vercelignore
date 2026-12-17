@@ -1,0 +1,9 @@
+/*.html
+!/index.html
+.vercel
+.env*
+.claude
+.git
+.gitignore
+README.md
+images/symbol.jpg
